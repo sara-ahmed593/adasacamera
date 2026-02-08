@@ -1,0 +1,54 @@
+.btn-orange{
+background: #ED5E0E;
+color: white;
+transition: 0.3s;
+}
+.btn-orange:hover{
+transform: translateY(-3px) ;
+}
+
+.dark-bg {
+    background-color: #161616; 
+    padding: 15px 0;
+}
+.text-orange {
+    color: #D37208;
+}
+.by-search {
+    color: gray;
+    font-size: 1.2rem;
+    padding: 15px;
+    border-radius: 10px ;
+    padding-right: 25px;
+}
+.by-search:hover {
+    color: #D37208;
+    border: 1px solid gray;
+    
+}
+#links .nav-link{
+    color: gray;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+#links .nav-link:hover{
+    color: white;
+
+}
+
+#links .active-link{
+    background: linear-gradient(90deg , #FF6800, #F64B00);
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+

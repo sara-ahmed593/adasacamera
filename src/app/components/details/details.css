@@ -1,0 +1,246 @@
+ .hero-section {
+     position: relative;
+     height: 80vh;
+     background-size: cover;
+     background-position: center;
+ }
+
+
+ .breadcrumb-nav {
+     background: rgba(255, 255, 255, 0.1);
+     padding: 8px 20px;
+     border-radius: 50px;
+     font-size: 0.9rem;
+ }
+
+ .breadcrumb-nav a {
+     color: white;
+     text-decoration: none;
+ }
+
+ .orange-text {
+     color: #ff6600;
+ }
+
+ .badge-custom {
+     background-color: #ff6600;
+     color: white;
+     padding: 5px 20px;
+     border-radius: 8px;
+     font-weight: bold;
+ }
+
+ .meta-info {
+     font-size: 0.85rem;
+     color: #ddd;
+ }
+
+ .main-title {
+     max-width: 800px;
+     line-height: 1.4;
+ }
+
+ .author-card {
+     background: rgba(255, 255, 255, 0.05);
+     padding: 10px 20px;
+     border-radius: 15px;
+     border: 1px solid rgba(255, 255, 255, 0.1);
+ }
+
+ .author-card img {
+     width: 50px;
+     height: 50px;
+     object-fit: cover;
+ }
+
+ .quote-box {
+     border: 1px solid rgb(112, 74, 3);
+     background: rgba(255, 102, 0, 0.05);
+     padding: 20px;
+     border-radius: 10px;
+     text-align: center;
+     color: #ddd;
+     margin-bottom: 40px;
+ }
+
+ .content-text {
+     color: #888;
+     margin-top: 15px;
+     font-size: 0.9rem;
+ }
+
+ .section-title {
+     color: white;
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin-top: 40px;
+
+ }
+
+ .section-title i {
+     color: #ff6600;
+     font-size: 1.2rem;
+     border-radius: 5px;
+
+     border: 1px solid #ff6600;
+ }
+
+ .sidebar-card {
+     background: #111111;
+     border: 1px solid #222;
+     border-radius: 15px;
+     padding: 20px;
+     margin-bottom: 30px;
+ }
+
+ .toc-item {
+     display: flex;
+     justify-content: end;
+     align-items: center;
+     padding: 6px;
+     color: #aaa;
+     font-size: 0.7rem;
+     border-radius: 10px;
+     margin-bottom: 6px;
+     text-decoration: none;
+     transition: 0.3s;
+ }
+
+ .toc-number {
+     background: #222;
+     width: 25px;
+     height: 25px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 40%;
+     font-size: 12px;
+ }
+
+
+ .toc-item:hover {
+     color: #ff6600;
+     background: #572504;
+
+ }
+
+ .ul-icon {
+     border: 1px solid #ff6600;
+     color: #ff6600;
+     border-radius: 5px;
+     padding: 5px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .info-box {
+     background: black;
+     border-radius: 12px;
+     padding: 15px;
+     text-align: center;
+ }
+
+ .info-box i {
+     color: #ff6600;
+     font-size: 1.5rem;
+     margin-bottom: 10px;
+ }
+
+
+
+ .article-card {
+     background: #000;
+     border-radius: 20px;
+     overflow: hidden;
+     position: relative;
+     height: 350px;
+     cursor: pointer;
+     border: 1px solid #222;
+     transition: transform 0.3s ease;
+ }
+
+ .article-card:hover {
+     transform: translateY(-10px);
+ }
+
+
+ .card-image-wrapper {
+     position: relative;
+     width: 100%;
+     height: 100%;
+ }
+
+ .card-img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     transition: transform 0.5s ease;
+ }
+
+ .article-card:hover .card-img {
+     transform: scale(1.1);
+ }
+
+
+ .card-overlay {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.9) 100%);
+ }
+
+
+ .badge-category {
+     position: absolute;
+     top: 15px;
+     right: 15px;
+     background-color: #ff6600;
+     color: white;
+     padding: 4px 15px;
+     border-radius: 10px;
+     font-size: 0.75rem;
+     font-weight: bold;
+     z-index: 2;
+ }
+
+
+ .card-content-floating {
+     position: absolute;
+     bottom: 0;
+     right: 0;
+     left: 0;
+     padding: 20px;
+     z-index: 2;
+     text-align: right;
+ }
+
+ .article-title {
+     color: white;
+     font-size: 1.1rem;
+     font-weight: bold;
+     margin: 0;
+     line-height: 1.4;
+ }
+
+
+ .author-img-mini {
+     width: 25px;
+     height: 25px;
+     border-radius: 50%;
+     object-fit: cover;
+     border: 1px solid #ff6600;
+ }
+
+ .author-name-mini,
+ .read-time-mini {
+     color: #bbb;
+     font-size: 0.75rem;
+ }
+
+ .read-time-mini i {
+     font-size: 0.7rem;
+ }

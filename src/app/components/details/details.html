@@ -1,0 +1,176 @@
+<div class="hero-section" [style.background-image]="
+  Pselect?.image
+    ? 'linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.8)), url(' + Pselect?.image + ')'
+    : 'linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.9))'
+">
+    <div class="container h-100 d-flex flex-column justify-content-center align-items-end text-white">
+
+        <nav class="breadcrumb-nav mb-4">
+
+
+            <a routerLink="/blog">المدونة</a>
+            <i class="fas fa-chevron-left mx-2 small"></i>
+            <span class="orange-text">{{Pselect?.category}}</span>
+            <i class="fas fa-chevron-left mx-2 small"></i>
+            <a routerLink=""><i class="fas fa-home"></i></a>
+        </nav>
+
+        <div class="d-flex align-items-center mb-3">
+            <span class="meta-info ms-3">
+                <i class="far fa-clock"></i> {{Pselect?.readTime}}
+            </span>
+            <span class="meta-info ms-3">
+                <i class="far fa-calendar-alt"></i> {{Pselect?.date}}
+            </span>
+            <span class="badge-custom ms-3">{{Pselect?.category}}</span>
+
+
+        </div>
+        <h1 class=" h1 fw-bold mb-4 main-title">
+            أسرار تصوير البورتريه: كيف تلتقط
+        </h1>
+        <h1 class=" h1 fw-bold mb-4 main-title">
+            روح الشخصية
+        </h1>
+
+        <div class="author-card d-flex align-items-center">
+            <div class="text-end me-3">
+                <h6 class="mb-0 fw-bold">محمد علي</h6>
+                <small class="text-secondary">مصور بورتريه</small>
+            </div>
+            <img [src]="Pselect?.author?.avatar" alt="Author" class="rounded-circle " style="border:1px solid #ff6600;">
+        </div>
+
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="row g-5">
+
+        <div class="col-3">
+            <div class="sidebar-card">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h5 class="mb-0 text-light">محتويات المقال</h5>
+                    <i class="fas fa-list-ul ul-icon"></i>
+                </div>
+                <a href="#" class="toc-item"><span>التواصل مع الموضوع</span> <span class="toc-number">1</span></a>
+                <a href="#" class="toc-item"><span>اختيار العدسة المناسبة</span> <span class="toc-number">2</span></a>
+                <a href="#" class="toc-item"><span>الإضاءة الطبيعية</span> <span class="toc-number">3</span></a>
+                <a href="#" class="toc-item"><span>التركيز على العيون</span> <span class="toc-number">4</span></a>
+                <a href="#" class="toc-item"><span>الخلفية والتكوين</span> <span class="toc-number">5</span></a>
+                <a href="#" class="toc-item border-0"><span>الخلاصة</span> <span class="toc-number">6</span></a>
+            </div>
+
+            <div class="row g-3 sidebar-card">
+
+                <div class="col-6">
+                    <div class="info-box border border-secondary">
+                        <i class="far fa-calendar-alt"></i>
+                        <p class="mb-0 fw-bold text-light">{{Pselect?.date}}</p>
+                        <small class="text-secondary">تاريخ النشر</small>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="info-box border border-secondary">
+                        <i class="far fa-clock"></i>
+                        <p class="mb-0 fw-bold text-light">{{Pselect?.readTime}}</p>
+                        <small class="text-secondary">وقت القراءة</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-9" style="direction: rtl;">
+            <div class="quote-box">
+                {{Pselect?.excerpt}}
+            </div>
+
+            <p class="content-text">
+                {{ Pselect?.content?.split('\n\n## ')?.[0] || '' }}
+            </p>
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+            <div class="section-title">
+                <i class="fas fa-camera"></i>
+                <h3 class="mb-0 text-light">التواصل مع الموضوع</h3>
+            </div>
+            <p class="content-text">قبل أن تمسك الكاميرا، تحدث مع الشخص. اجعله يشعر بالراحة. الابتسامة الحقيقية والنظرة
+                الطبيعية تأتي فقط عندما يثق بك الموضوع.</p>
+
+
+
+        </div>
+    </div>
+</div>
+
+
+<div class="row g-4 text-end" dir="rtl">
+    @for (product of filteredlist; track product.id) {
+    <div class="col-lg-4 col-md-6">
+        <div class="article-card" [routerLink]="['/details', product.slug]">
+            <div class="card-image-wrapper">
+                <img [src]="product.image" [alt]="product.title" class="card-img" />
+                <div class="card-overlay"></div>
+
+                <span class="badge-category">{{ product.category }}</span>
+
+                <div class="card-content-floating">
+                    <h4 class="article-title">{{ product.title }}</h4>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <div class="author-info d-flex align-items-center">
+                            <img [src]="product.author.avatar" alt="author" class="author-img-mini" />
+                            <span class="author-name-mini ms-2">{{ product.author.name }}</span>
+                        </div>
+                        <div class="read-time-mini">
+                            {{ product.readTime }} <i class="fa-regular fa-clock ms-1"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    }
+</div>

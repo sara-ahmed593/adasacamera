@@ -1,0 +1,120 @@
+
+.footer-custom {
+    background: radial-gradient(circle at 50% 50%, rgba(255, 102, 17, 0.08) 0%, #000 50%), #0a0a0a;
+
+}
+
+.logo-box {
+    background: linear-gradient(90deg , #FF6800, #F64B00);
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+   
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    background-color: #1a1a1a;
+    color: #888;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+    border: 1px solid #333;
+}
+
+.social-icons a:hover {
+    background-color: #FF6800;
+    color: white;
+    transform:scale(1.2);
+}
+
+.footer-title {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    position: relative;
+    padding-right: 5px;
+}
+
+.footer-title::after {
+    content: "";
+    position: absolute;
+    right: -20px; 
+    top: 50%;
+    width: 20px;
+    height: 2px;
+    background: linear-gradient(90deg , #FF6E00, #F2AB00);
+}
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links li a {
+    display: inline-flex;
+    text-align: center;
+    gap: 8px;
+    overflow: hidden;
+    color: #888;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-links li i {
+   opacity: 0;
+   transform: translateX(15px);
+   transition: 0.3s;
+}
+
+.footer-links :hover a {
+    color: #FF6611;
+transform: translateX(-5px);}
+.footer-links :hover i {
+    opacity: 1;
+    color: #FF6611;
+transform: translateX(0);}
+
+.btn-orange {
+    background: linear-gradient(90deg , #FF6800, #F64B00);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+.btn-orange:hover{
+    transform: translateY(-3px);
+}
+.custom-input {
+    background-color:#160E08 ;
+    border: 1px solid rgb(143, 140, 140) ;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: end;
+}
+
+.custom-input:focus {
+    background-color: #160E08;
+    border-color: #FF6611;
+    color: white;
+    box-shadow: none;
+    
+}
+.h-orange{
+    color: #888;
+    transition: 0.3s;
+}
+.h-orange:hover{
+    color: #FF6611;
+}
+
+.text-orange {
+    color: #FF6611;
+}

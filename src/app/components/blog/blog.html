@@ -1,0 +1,157 @@
+
+<section class="blog-hero text-center py-5">
+  <div class="container">
+
+    <div class="mb-4">
+      <span class="badge c-badge">
+        مدونتنا
+        <i class="fa-regular fa-copy me-1"></i>
+        <span class="dot"></span>
+      </span>
+    </div>
+
+    <h1 class="hero-title mb-3">
+      استكشف <span class="text-orange">مقالاتنا</span>
+    </h1>
+
+    <p class="hero-subtitle mb-5">
+      اكتشف الدروس والرؤى وأفضل الممارسات للتطوير الحديث
+    </p>
+
+  </div>
+</section>
+
+<section class="bg-black py-4">
+  <div class="container">
+    <div class=" d-flex flex-wrap justify-content-between align-items-center gap-3 mb-5">
+
+      
+      <div class=" d-flex flex-wrap gap-2">
+        <button class="btn btn-category" [class.active]="currentCategory === 'معدات'" (click)="filtercategory('معدات') ">معدات</button>
+        <button class="btn btn-category" [class.active]="currentCategory === 'تقنيات'" (click)="filtercategory('تقنيات') ">تقنيات</button>
+        <button class="btn btn-category" [class.active]="currentCategory === 'مناظر طبيعية'" (click)="filtercategory('مناظر طبيعية') " >مناظر طبيعية</button>
+        <button class="btn btn-category" [class.active]="currentCategory === 'بورتريه'" (click)="filtercategory('بورتريه') " >بورتريه</button>
+        <button class="btn btn-category" [class.active]="currentCategory === 'إضاءة'"  (click)="filtercategory('إضاءة') " >إضاءة</button>
+        <button class="btn btn-category" [class.active]="currentCategory === 'الكل'" (click)="filtercategory('الكل') " >جميع المقالات</button>
+      </div>
+
+    
+      <div class="search-wrapper position-relative">
+        
+        <input
+          type="text"
+          class="form-control search-input"
+          placeholder="ابحث في المقالات..."
+          (input)="search($event.target.value)"
+        >
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+      </div>
+      
+    </div>
+
+     <div class="d-flex justify-content-between align-items-center mb-4 text-white">
+       
+
+      <div class="view-options d-flex gap-2">
+         <button class="btn btn-dark-square "  [class.active]="viewMode === 'grid'" (click)="setView('grid')"><i class="fa-solid fa-table-cells-large"></i></button>
+         <button class="btn btn-dark-square" [class.active]="viewMode === 'list'" (click)="setView('list')"><i class="fa-solid fa-list"></i></button>
+      </div>
+      
+       <p class="m-1 text-secondary ">عرض <span class="text-light">{{ productlist.length }}</span> مقالات</p>
+    </div>
+
+    
+         <div class="row g-4" [ngClass]="{ 'list-view': viewMode === 'list' }">
+
+           @for (product of paginatedProducts; track product.id) {
+ <div [class.col-4]="viewMode === 'grid'" [class.col-12]="viewMode === 'list'" >
+    <div class="article-card" routerLink="/details" [state]="{ title: product.title }" >
+        <div class="card-image">
+        <img [src]="product.image" [alt]="product.title" class="card-img-top"  />
+        <span class="badge-category">{{ product.category }}</span>
+      </div>
+
+      <div class="card-body">
+         <div class="meta-info d-flex gap-3 mb-2">
+          <span>
+            <i class="fa-regular fa-clock"></i>
+            {{ product.readTime }}
+          </span>
+          <span>• {{formatDate( product.date) }}</span>
+        </div>
+
+         <h4 class="article-title">
+          {{ product.title }}
+        </h4>
+
+         <p class="article-excerpt">
+          {{ product.excerpt }}
+        </p>
+        
+        <div class="card-footer d-flex justify-content-between align-items-center mt-4" >
+       <div class="d-flex">  
+     <img [src]="product.author.avatar" alt="author" class="author-img"/>
+          
+      <div class="text-end pe-2">
+              <p class="author-name mb-0">
+                {{ product.author.name }}
+              </p>
+              <small class="text-secondary author-role">
+                {{ product.author.role }}
+              </small>
+        </div>
+        </div>
+
+         <a routerLink ="/details" [state]="{ title: product.title }" class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+
+      </div> 
+
+      </div>
+    </div>
+  </div>
+}
+
+
+
+      
+     </div>
+     
+
+    </div>
+ <div class="d-flex justify-content-center gap-2 mt-5" dir="rtl">
+  
+  <button
+    class="btn btn-dark-square px-3" 
+    (click)="goToPage(currentPage - 1)"
+    [disabled]="currentPage === 1">
+    <i class="fa-solid fa-angle-right"></i>
+  </button>
+
+ 
+@for (page of pages; track page) {
+  <button
+    class="btn btn-dark-square"
+    [class.active]="currentPage === page"
+    (click)="goToPage(page)">
+    {{ page }}
+  </button>
+}
+
+  <button
+    class="btn btn-dark-square px-3"
+    (click)="goToPage(currentPage + 1)"
+    [disabled]="currentPage === totalPages">
+    <i class="fa-solid fa-angle-left"></i>
+  </button>
+</div>
+
+
+
+
+    
+ 
+
+
+ 
+</section>

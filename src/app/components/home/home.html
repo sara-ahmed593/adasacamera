@@ -1,0 +1,320 @@
+<section class="blog-hero text-center py-5">
+  <div class="container">
+
+    <div class="mb-4">
+      <span class="badge c-badge">
+        مرحباً بك في عدسة
+        <span class="dot2"></span>
+        <span class="dot"></span>
+      </span>
+    </div>
+
+    <h1 class="hero-title mb-1">اكتشف <span class="text-orange">فن</span></h1>
+    <h1 class="hero-title mb-4">التصوير الفوتوغرافي</h1>
+
+    <p class="hero-subtitle mb-5">
+      انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.
+    </p>
+
+    <div class="actions">
+      <a href="#" routerLink="/about" class="btn btn-ghost">اعرف المزيد
+        <i class="fa-solid fa-circle-info"></i>
+      </a>
+      <a href="#" routerLink="/blog" class="btn btn-filled"> <i class="fa-solid fa-arrow-left "></i> استكشف المقالات
+      </a>
+
+    </div>
+
+    <div class="stats-container">
+
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-pen-nib"></i></div>
+        <span class="stat-number">6</span>
+        <span class="stat-label">كاتب</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-folder-open"></i></div>
+        <span class="stat-number">4</span>
+        <span class="stat-label">تصنيفات</span>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+        <span class="stat-number" style="direction: rtl;">+10ألف</span>
+        <span class="stat-label">قارئ</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-newspaper"></i></div>
+        <span class="stat-number">50+</span>
+        <span class="stat-label">مقالة</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class=" py-5" style="color: #0A0A0A;">
+  <div class="container">
+
+    <div class="section-header d-flex justify-content-between align-items-center mb-5">
+      <a href="#" routerLink="/blog" class="btn-view-all"><i class="fa-solid fa-chevron-left"></i>عرض الكل </a>
+      <div class="header-text text-end">
+        <div class="mb-4">
+          <span class="badge c-badge">
+            مميز
+            <span class="dot2"></span>
+            <span class="dot"></span>
+          </span>
+        </div>
+        <h1 class="fw-bold text-white">مقالات مختارة</h1>
+        <p class="text-secondary">محتوى منتقى لبدء رحلة تعلمك</p>
+      </div>
+    </div>
+
+
+
+    @for (product of productlist; track product.id) {
+    <div class="main-article-card">
+
+      <div class="article-content">
+        <div class="article-meta mb-3">
+          <span class="read-time">
+            <i class="fa-regular fa-clock"></i>
+            {{ product.readTime }}
+          </span>
+
+          <span class="article-tag">
+            {{ product.category }}
+          </span>
+        </div>
+
+        <h2 class="article-title ">
+          {{ product.title }}
+        </h2>
+
+        <p class="article-excerpt ">
+          {{ product.excerpt }}
+        </p>
+
+        <div class="article-footer d-flex justify-content-between align-items-center mt-auto">
+          <a routerLink="/details" class="read-more-link">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span class="more"> اقرأ المقال</span>
+
+          </a>
+
+          <div class="author-info d-flex align-items-center gap-2">
+            <div class="author-details text-end">
+              <span class="author-name d-block">
+                {{ product.author.name }}
+              </span>
+              <span class="post-date">
+                {{formatDate( product.date) }}
+              </span>
+            </div>
+
+            <div class="author-wrapper">
+              <img [src]="product.author.avatar" alt="author" class="author-img">
+
+              <span class="circle"></span>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div class="article-image">
+        <img [src]="product.image" [alt]="product.title">
+
+
+        <span class="featured-tag">
+          @if (product.featured) {
+          <i class="fa-solid fa-star"></i> مميز
+          }</span>
+
+      </div>
+    </div>
+    }
+
+
+
+  </div>
+</section>
+
+<section class="categories-section text-center py-5">
+  <div class="container">
+    <div class="mb-4">
+      <span class="badge c-badge">
+        <span class="dot2"></span>
+        <span class="dot"></span>
+        التصنيفات
+
+      </span>
+    </div>
+
+    <h2 class="section-title mb-3">استكشف حسب الموضوع</h2>
+    <p class="section-subtitle mb-5">اعثر على محتوى مصمم حسب اهتماماتك</p>
+
+    <div class="parent">
+
+      <div class="category-card div-5 " routerLink="/blog">
+
+        <div>
+          <div class="icon-box"><i class="fa-solid fa-camera"></i></div>
+          <h3 class="cat-name">معدات</h3>
+          <span class="cat-count">3 مقالة</span>
+        </div>
+        <a class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+      </div>
+
+      <div class="category-card div-4" routerLink="/blog">
+        <div>
+          <div class="icon-box"><i class="fa-solid fa-sliders"></i></div>
+          <h3 class="cat-name">تقنيات</h3>
+          <span class="cat-count">5 مقالة</span>
+        </div>
+        <a class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+      </div>
+
+      <div class="category-card div-3" routerLink="/blog">
+        <div>
+          <div class="icon-box"><i class="fa-solid fa-mountain-sun"></i></div>
+          <h3 class="cat-name">مناظر طبيعية</h3>
+          <span class="cat-count">2 مقالة</span>
+        </div>
+        <a class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+      </div>
+
+      <div class="category-card div-2" routerLink="/blog">
+        <div>
+          <div class="icon-box"><i class="fa-solid fa-user"></i></div>
+          <h3 class="cat-name">بورتريه</h3>
+          <span class="cat-count">3 مقالة</span>
+        </div>
+        <a class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+      </div>
+
+      <div class="category-card div-1" routerLink="/blog">
+        <div>
+          <div class="icon-box"><i class="fa-solid fa-sun"></i></div>
+          <h3 class="cat-name">إضاءة</h3>
+          <span class="cat-count">3 مقالة</span>
+        </div>
+
+        <a class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+<section class=" py-5" style="color: #0A0A0A;">
+  <div class="container">
+
+    <div class="section-header d-flex justify-content-between align-items-center mb-5">
+      <a class="read-more-link more1">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span> عرض جميع المقالات</span>
+
+      </a>
+      <div class="header-text text-end">
+        <div class="mb-4">
+          <span class="badge c-badge">
+            الاحدث
+            <span class="dot2"></span>
+            <span class="dot"></span>
+          </span>
+        </div>
+        <h1 class="fw-bold text-white"> أحدث المقالات</h1>
+        <p class="text-secondary"> محتوى جديد طازج من المطبعة</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      @for (product of list; track product.id) {
+      <div class="col-4">
+
+        <div class="article-card" routerLink="/details">
+          <div class="card-image">
+            <img [src]="product.image" [alt]="product.title" class="card-img-top" />
+            <span class="badge-category">{{ product.category }}</span>
+          </div>
+
+          <div class="card-body">
+            <div class="meta-info d-flex gap-3 mb-2">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                {{ product.readTime }}
+              </span>
+              <span>• {{formatDate( product.date) }}</span>
+            </div>
+
+            <h4 class="article-title">
+              {{ product.title }}
+            </h4>
+
+            <p class="article-excerpt">
+              {{ product.excerpt }}
+            </p>
+
+            <div class="card-footer d-flex justify-content-between align-items-center mt-4">
+              <div class="d-flex">
+                <img [src]="product.author.avatar" alt="author" class="author-img" />
+
+                <div class="text-end pe-2">
+                  <p class="author-name mb-0">
+                    {{ product.author.name }}
+                  </p>
+                  <small class="text-secondary author-role">
+                    {{ product.author.role }}
+                  </small>
+                </div>
+              </div>
+
+              <a routerLink="/details" class="btn-arrow"><i class="fa-solid fa-angle-left"></i></a>
+
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</section>
+
+
+<section class="newsletter-section">
+  <div class="newsletter-card">
+    <div class="mail-icon">
+      <i class="fa-regular fa-envelope"></i>
+    </div>
+
+    <h2>اشترك في <span class="text-orange">نشرتنا الإخبارية</span></h2>
+    <p>احصل على نصائح التصوير الحصرية ودروس جديدة مباشرة في بريدك الإلكتروني</p>
+
+    <form class="subscribe-form">
+      <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+      <button type="submit">اشترك الآن</button>
+    </form>
+
+    <div class="newsletter-footer">
+      <div class="subscribers-avatars">
+        <img src="avatar-1.jfif" alt="user">
+        <img src="avatar-2.jfif" alt="user">
+        <img src="avatar-3.jfif" alt="user">
+        <span>انضم لـ <span class="text-light">+10,000</span> مصور</span>
+        <span class="pe-3"> بدون إزعاج</span>
+        <span class="pe-3"> إلغاء الاشتراك في أي وقت</span>
+      </div>
+
+    </div>
+  </div>
+</section>
